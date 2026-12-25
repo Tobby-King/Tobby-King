@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-label="Oluwatobi Olatunji, Full-Stack and React Native Developer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2A24"/><stop offset="1" stop-color="#0D1B1E"/></linearGradient></defs>
+<rect x="2" y="2" width="896" height="256" rx="24" fill="url(#g)" stroke="#1F5A4C" stroke-width="2"/>
+<circle cx="800" cy="130" r="112" fill="#B4532A" opacity=".22"/>
+<text x="44" y="66" font-size="20" font-weight="600" fill="#F2A65A">Hi, I'm</text>
+<text x="42" y="116" font-size="50" font-weight="800" fill="#fff">Oluwatobi Olatunji</text>
+<text x="44" y="152" font-size="20" fill="#C9DAD5">Full-Stack &amp; React Native Developer, Founder of Mindalitix</text>
+<rect x="44" y="178" width="160" height="34" rx="17" fill="#B4532A"/><text x="124" y="201" text-anchor="middle" font-size="16" font-weight="600" fill="#fff">React Native</text>
+<rect x="216" y="178" width="112" height="34" rx="17" fill="#1F7A63"/><text x="272" y="201" text-anchor="middle" font-size="16" font-weight="600" fill="#fff">Web apps</text>
+<rect x="340" y="178" width="120" height="34" rx="17" fill="#2F5FA8"/><text x="400" y="201" text-anchor="middle" font-size="16" font-weight="600" fill="#fff">AI agents</text>
+<rect x="472" y="178" width="166" height="34" rx="17" fill="#7A4A9E"/><text x="555" y="201" text-anchor="middle" font-size="16" font-weight="600" fill="#fff">Machine learning</text>
+<g transform="rotate(7 800 130)"><rect x="748" y="34" width="104" height="194" rx="18" fill="#07110F" stroke="#F2A65A" stroke-width="3"/><rect x="784" y="43" width="32" height="7" rx="3.5" fill="#F2A65A"/><rect x="760" y="62" width="36" height="36" rx="9" fill="#B4532A"/><rect x="804" y="62" width="36" height="36" rx="9" fill="#1F7A63"/><rect x="760" y="106" width="36" height="36" rx="9" fill="#2F5FA8"/><rect x="804" y="106" width="36" height="36" rx="9" fill="#7A4A9E"/><rect x="760" y="154" width="80" height="8" rx="4" fill="#C9DAD5"/><rect x="760" y="169" width="56" height="8" rx="4" fill="#56706A"/><rect x="760" y="190" width="80" height="22" rx="11" fill="#F2A65A"/></g>
+</svg>
