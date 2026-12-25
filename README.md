@@ -128,7 +128,10 @@
 |---|---|---|
 | 🌸 **[Florece](https://apps.apple.com/app/id6812533999)** | Daily affirmations iOS app, **live on the App Store** | React Native, Expo, RevenueCat, Supabase, PostHog, Next.js |
 | 🙏 **[Luzita](https://apps.apple.com/app/id6813334368)** | Daily prayer app in 3 languages, **live in 174 territories** | React Native, Expo, RevenueCat, Supabase, audio |
-| 🥊 **Ringmogul** | MMA career simulation game with on-device voice, 92 unit tests | React Native, Expo, SQLite, Zustand, Vitest |
+| 🥊 **[Ringmogul](https://apps.apple.com/app/id6827410332)** | MMA career simulation game with on-device voice, 92 unit tests | React Native, Expo, SQLite, Zustand, Vitest |
+| 🦴 **[Ostov Anatomica](https://apps.apple.com/app/id6840413784)** | 3D anatomy learning app with a guided course, **live on the App Store** | iOS |
+| 🚗 **[Tamrur](https://apps.apple.com/app/id6820310302)** | Israeli driving theory test practice with mock tests, **live on the App Store** | iOS |
+| 🍽️ **[7feastr](https://apps.apple.com/app/id6821627725)** | Food ordering and weekly meal planning, **live on the App Store** | iOS |
 | 🎓 **Mindalitix Academy** | EdTech platform with AI-personalised learning paths and course analytics | Full-stack, AI |
 | 🧬 **Lassa Fever ML Model** | Machine-learning model to support Lassa fever diagnosis (paper at ICECER 2026) | Python, ML |
 | 🗳️ **[Ghost Unit Radar](https://github.com/Tobby-King/ghost-unit-radar)** | Checks every Nigerian polling unit against satellite data (AI4Elections Hackathon 2026) | TypeScript |
