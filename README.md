@@ -1,8 +1,5 @@
-<h1 align="center">Hi 👋, I'm Oluwatobi Olatunji</h1>
-<h3 align="center">Full-Stack & React Native Developer · Founder of Mindalitix</h3>
-
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=I+build+mobile+apps%2C+web+apps+%26+AI+tools;Multiple+apps+live+on+the+App+Store+%F0%9F%93%B1;Luzita+is+live+in+174+territories+%F0%9F%8C%8D;Open+to+remote+roles+worldwide+%F0%9F%9A%80" alt="Typing SVG" /></a>
+  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Oluwatobi Olatunji. Full-Stack and React Native Developer, Founder of Mindalitix" />
 </p>
 
 <p align="center">
@@ -12,7 +9,9 @@
   <a href="https://apps.apple.com/app/id6813334368"><img src="https://img.shields.io/badge/Luzita-App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Luzita on the App Store" /></a>
 </p>
 
----
+<p align="center">
+  <img src="assets/highlights.svg" width="100%" alt="2 apps live on the App Store, Luzita live in 174 territories, 92 unit tests in Ringmogul, 1 ML paper at ICECER 2026" />
+</p>
 
 ### 🧑‍💻 About Me
 
@@ -28,9 +27,9 @@
 
 ---
 
-### 🛠️ Languages
+### 🛠️ Tech Stack
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" />
@@ -47,9 +46,7 @@
   <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" />
 </p>
 
-### 📱 Mobile
-
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
   <img src="https://img.shields.io/badge/EAS_Build-4630EB?style=for-the-badge&logo=expo&logoColor=white" />
@@ -64,9 +61,7 @@
   <img src="https://img.shields.io/badge/Kotlin_(Native_Android)-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
 </p>
 
-### 🌐 Web & Backend
-
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
@@ -83,9 +78,7 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
-### 🤖 AI & Data
-
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/AI_%26_LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
@@ -96,9 +89,7 @@
   <img src="https://img.shields.io/badge/AI_Coding_Agents-6E40C9?style=for-the-badge&logoColor=white" />
 </p>
 
-### ☁️ Cloud & Systems
-
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
@@ -109,18 +100,14 @@
   <img src="https://img.shields.io/badge/Distributed_Systems-37474F?style=for-the-badge&logoColor=white" />
 </p>
 
-### 💳 Payments & Growth
-
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/RevenueCat-F25A5A?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/In--App_Purchases-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
   <img src="https://img.shields.io/badge/App_Store_Optimization-0D96F6?style=for-the-badge&logo=apple&logoColor=white" />
   <img src="https://img.shields.io/badge/Meta_Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
 </p>
 
-### ⚙️ CI/CD, Testing & Tools
-
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black" />
@@ -146,19 +133,6 @@
 | 🧬 **Lassa Fever ML Model** | Machine-learning model to support Lassa fever diagnosis (paper at ICECER 2026) | Python, ML |
 | 🗳️ **[Ghost Unit Radar](https://github.com/Tobby-King/ghost-unit-radar)** | Checks every Nigerian polling unit against satellite data (AI4Elections Hackathon 2026) | TypeScript |
 | 🏦 **Gaskiyya Bank SDK** | Fintech SDK and AI diagnostics prototypes (Zecathon 6.0) | TypeScript, AI |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tobby-King&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tobby-King&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Tobby-King&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
 
 ---
 
