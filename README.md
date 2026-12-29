@@ -23,6 +23,7 @@
 - 🧠 Published ML research on **Lassa fever diagnosis** at ICECER 2026
 - 🎓 MSc, PhD in progress at Achievers University, Owo
 - 🌍 Based in Nigeria, **open to full-time, contract and freelance remote roles**
+- 🕒 Used to working independently and remotely, with fluent written and spoken English
 - 📫 Reach me at **oluwatobiolatunji43@gmail.com**
 
 ---
@@ -122,6 +123,22 @@
 
 ---
 
+### 🧰 Full Skill Set
+
+| Area | Skills |
+|---|---|
+| **Languages** | JavaScript, TypeScript, Python, SQL, HTML and CSS, Ruby, Rust, PHP, Swift, Kotlin, R |
+| **Frontend** | React, Next.js, Angular, Vue 3, Redux and state management, Core Web Vitals, accessibility (WCAG 2.1 AA) |
+| **Mobile** | React Native, Expo, Flutter, iOS and Android |
+| **Backend** | Node.js, NestJS, Ruby on Rails, Symfony, REST, GraphQL, webhooks, OAuth 2.1, Stripe, Redis, BullMQ job queues, system design |
+| **Databases** | PostgreSQL, MySQL, Prisma, database design, query optimisation, multi-tenant data isolation |
+| **AI and data** | MCP, apps and plugins for ChatGPT, Claude and Grok, prompt engineering, AI agents, RAG, AI evaluation, AI-assisted coding and output review, PyTorch, scikit-learn, XGBoost, LightGBM, statistics, A/B testing |
+| **Cloud and DevOps** | Git, Linux, Docker, Kubernetes, AWS, Azure, Google Cloud, Heroku, CI/CD, monitoring and incident fixing |
+| **Testing** | Unit and integration tests, Jest, Vitest, Cypress, Playwright, test-driven development, load testing |
+| **Also** | Web scraping, Chrome extensions, audio, video and 3D tools, GIS mapping, IoT, Jira, customer support, technical writing |
+
+---
+
 ### 🚀 Featured Projects
 
 | Project | What it is | Built with |
@@ -133,8 +150,11 @@
 | 🚗 **[Tamrur](https://apps.apple.com/app/id6820310302)** | Israeli driving theory test practice with mock tests, **live on the App Store** | iOS |
 | 🍽️ **[7feastr](https://apps.apple.com/app/id6821627725)** | Food ordering and weekly meal planning, **live on the App Store** | iOS |
 | 🎓 **Mindalitix Academy** | EdTech platform with AI-personalised learning paths and course analytics | Full-stack, AI |
-| 🧬 **Lassa Fever ML Model** | Machine-learning model to support Lassa fever diagnosis (paper at ICECER 2026) | Python, ML |
-| 🗳️ **[Ghost Unit Radar](https://github.com/Tobby-King/ghost-unit-radar)** | Checks every Nigerian polling unit against satellite data (AI4Elections Hackathon 2026) | TypeScript |
+| 🧬 **[Lassa Fever ML](https://github.com/Tobby-King/lassa-fever-ml)** | Machine-learning app to support Lassa fever research (paper at ICECER 2026), with synthetic sample data | Python, scikit-learn, SHAP, Streamlit |
+| 🌼 **[DAISY AI](https://github.com/Tobby-King/DAISY-AI)** | Local AI coding assistant: command-line tool and VS Code extension | TypeScript, Ollama, MCP, Vitest |
+| 🔍 **[Truth AI Detector](https://github.com/Tobby-King/truth-ai-detector-app)** | Four-stage pipeline for flagging AI-generated text and images and likely misinformation | Python, FastAPI, scikit-learn |
+| 🎨 **[AI Content Generator](https://github.com/Tobby-King/ai-content-generator)** | Plans, writes and illustrates social posts for fictional AI personas | Python, Flask, SQLAlchemy, Groq |
+| 🗳️ **Ghost Unit Radar** | Checks every Nigerian polling unit against satellite data (AI4Elections Hackathon 2026) | TypeScript |
 | 🏦 **Gaskiyya Bank SDK** | Fintech SDK and AI diagnostics prototypes (Zecathon 6.0) | TypeScript, AI |
 
 ---
