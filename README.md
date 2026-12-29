@@ -173,6 +173,7 @@ Forks of projects built by other teams, which I'm studying and plan to contribut
 | Explainable ML | **[shap/shap](https://github.com/shap/shap)** | Explains the output of machine learning models | [Fork](https://github.com/Tobby-King/shap) |
 | React Native | **[founded-labs/react-native-reusables](https://github.com/founded-labs/react-native-reusables)** | shadcn/ui-style components for React Native | [Fork](https://github.com/Tobby-King/react-native-reusables) |
 | Flutter | **[flutter/samples](https://github.com/flutter/samples)** | Flutter examples and demos | [Fork](https://github.com/Tobby-King/samples) |
+| NestJS | **[nestjs/nest](https://github.com/nestjs/nest)** | TypeScript framework for Node.js backends | [Fork](https://github.com/Tobby-King/nest) |
 | Job queues | **[taskforcesh/bullmq](https://github.com/taskforcesh/bullmq)** | Redis-based job queue for Node.js | [Fork](https://github.com/Tobby-King/bullmq) |
 | Security tools | **[keyshade-xyz/keyshade](https://github.com/keyshade-xyz/keyshade)** | Secret and configuration management | [Fork](https://github.com/Tobby-King/keyshade) |
 | Symfony | **[symfony/demo](https://github.com/symfony/demo)** | Reference Symfony application | [Fork](https://github.com/Tobby-King/demo) |
