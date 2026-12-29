@@ -163,11 +163,20 @@
 
 Forks of projects built by other teams, which I'm studying and plan to contribute to. All credit goes to the original authors.
 
-| Original project | What it does | My fork |
-|---|---|---|
-| **[callstack/agent-device](https://github.com/callstack/agent-device)** | Lets AI agents control mobile, web and desktop apps | [Fork](https://github.com/Tobby-King/agent-device) |
-| **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)** | Tests and evaluates prompts, AI agents and RAG | [Fork](https://github.com/Tobby-King/promptfoo) |
-| **[founded-labs/react-native-reusables](https://github.com/founded-labs/react-native-reusables)** | shadcn/ui-style components for React Native | [Fork](https://github.com/Tobby-King/react-native-reusables) |
+| Area | Original project | What it does | My fork |
+|---|---|---|---|
+| AI agents | **[callstack/agent-device](https://github.com/callstack/agent-device)** | Lets AI agents control mobile, web and desktop apps | [Fork](https://github.com/Tobby-King/agent-device) |
+| AI evaluation | **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)** | Tests and evaluates prompts, AI agents and RAG | [Fork](https://github.com/Tobby-King/promptfoo) |
+| MCP | **[modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)** | Official TypeScript SDK for MCP servers and clients | [Fork](https://github.com/Tobby-King/typescript-sdk) |
+| AI apps | **[vstorm-co/full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template)** | FastAPI and Next.js generator for AI apps | [Fork](https://github.com/Tobby-King/full-stack-ai-agent-template) |
+| RAG | **[LibreChat-AI/rag-api](https://github.com/LibreChat-AI/rag-api)** | RAG API with FastAPI, PostgreSQL and pgvector | [Fork](https://github.com/Tobby-King/rag-api) |
+| Explainable ML | **[shap/shap](https://github.com/shap/shap)** | Explains the output of machine learning models | [Fork](https://github.com/Tobby-King/shap) |
+| React Native | **[founded-labs/react-native-reusables](https://github.com/founded-labs/react-native-reusables)** | shadcn/ui-style components for React Native | [Fork](https://github.com/Tobby-King/react-native-reusables) |
+| Flutter | **[flutter/samples](https://github.com/flutter/samples)** | Flutter examples and demos | [Fork](https://github.com/Tobby-King/samples) |
+| Job queues | **[taskforcesh/bullmq](https://github.com/taskforcesh/bullmq)** | Redis-based job queue for Node.js | [Fork](https://github.com/Tobby-King/bullmq) |
+| Security tools | **[keyshade-xyz/keyshade](https://github.com/keyshade-xyz/keyshade)** | Secret and configuration management | [Fork](https://github.com/Tobby-King/keyshade) |
+| Symfony | **[symfony/demo](https://github.com/symfony/demo)** | Reference Symfony application | [Fork](https://github.com/Tobby-King/demo) |
+| Chrome extensions | **[GoogleChrome/chrome-extensions-samples](https://github.com/GoogleChrome/chrome-extensions-samples)** | Official Chrome extension samples | [Fork](https://github.com/Tobby-King/chrome-extensions-samples) |
 
 ---
 
