@@ -20,7 +20,6 @@
 - 🏢 Founder & Lead Developer at **Mindalitix Dev** (software agency) and **Mindalitix Academy** (EdTech platform)
 - 🤖 Build AI agent tooling: **MCP servers, AI evaluation frameworks and pgvector** search
 - 🏆 Competitive programmer in **C++** on Codeforces
-- 🧠 Published ML research on **Lassa fever diagnosis** at ICECER 2026
 - 🎓 MSc, PhD in progress at Achievers University, Owo
 - 🌍 Based in Nigeria, **open to full-time, contract and freelance remote roles**
 - 🕒 Used to working independently and remotely, with fluent written and spoken English
@@ -150,7 +149,7 @@
 | 🚗 **[Tamrur](https://apps.apple.com/app/id6820310302)** | Israeli driving theory test practice with mock tests, **live on the App Store** | iOS |
 | 🍽️ **[7feastr](https://apps.apple.com/app/id6821627725)** | Food ordering and weekly meal planning, **live on the App Store** | iOS |
 | 🎓 **Mindalitix Academy** | EdTech platform with AI-personalised learning paths and course analytics | Full-stack, AI |
-| 🧬 **[Lassa Fever ML](https://github.com/Tobby-King/lassa-fever-ml)** | Machine-learning app to support Lassa fever research (paper at ICECER 2026), with synthetic sample data | Python, scikit-learn, SHAP, Streamlit |
+| 🧬 **[Lassa Fever ML](https://github.com/Tobby-King/lassa-fever-ml)** | Machine-learning app to support Lassa fever research, with synthetic sample data | Python, scikit-learn, SHAP, Streamlit |
 | 🌼 **[DAISY AI](https://github.com/Tobby-King/DAISY-AI)** | Local AI coding assistant: command-line tool and VS Code extension | TypeScript, Ollama, MCP, Vitest |
 | 🔍 **[Truth AI Detector](https://github.com/Tobby-King/truth-ai-detector-app)** | Four-stage pipeline for flagging AI-generated text and images and likely misinformation | Python, FastAPI, scikit-learn |
 | 🎨 **[AI Content Generator](https://github.com/Tobby-King/ai-content-generator)** | Plans, writes and illustrates social posts for fictional AI personas | Python, Flask, SQLAlchemy, Groq |
