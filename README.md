@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/highlights.svg?v=2" width="100%" alt="Several apps live on the App Store, Luzita live in 174 territories, 92 unit tests in Ringmogul, 1 ML paper at ICECER 2026" />
+  <img src="assets/highlights.svg?v=3" width="100%" alt="Several apps live on the App Store, Luzita live in 174 territories, 92 unit tests in Ringmogul" />
 </p>
 
 ### 🧑‍💻 About Me
