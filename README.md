@@ -159,6 +159,18 @@
 
 ---
 
+### 🌍 Open Source I'm Exploring
+
+Forks of projects built by other teams, which I'm studying and plan to contribute to. All credit goes to the original authors.
+
+| Original project | What it does | My fork |
+|---|---|---|
+| **[callstack/agent-device](https://github.com/callstack/agent-device)** | Lets AI agents control mobile, web and desktop apps | [Fork](https://github.com/Tobby-King/agent-device) |
+| **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)** | Tests and evaluates prompts, AI agents and RAG | [Fork](https://github.com/Tobby-King/promptfoo) |
+| **[founded-labs/react-native-reusables](https://github.com/founded-labs/react-native-reusables)** | shadcn/ui-style components for React Native | [Fork](https://github.com/Tobby-King/react-native-reusables) |
+
+---
+
 ### ✍️ Dev Quote
 
 <p align="center">
